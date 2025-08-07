@@ -1,16 +1,16 @@
 # Exyra AI DeFi Assistant - Backend API
 
-A Next.js-based backend API powering Exyra's AI DeFi assistant, providing intelligent chat responses, real-time market data, gas estimation, and seamless DeFi protocol integration.
+A Next.js-based backend API powering Exyra's AI DeFi assistant, providing intelligent chat responses, real-time market data, gas estimation and seamless DeFi protocol integration.
 
 ## 🚀 Overview
 
 This backend serves as the intelligence layer for Exyra's DeFi assistant, offering:
 
 - **🤖 CopilotKit AI Integration**: Advanced conversational AI for DeFi guidance
-- **💰 Real-Time Market Data**: Token prices, yields, and market intelligence
+- **💰 Real-Time Market Data**: Token prices, yields and market intelligence
 - **⛽ Gas Optimization**: Smart gas price tracking and cost estimation  
 - **🔗 Multi-Chain Support**: Cross-chain protocol data and analytics
-- **📊 DeFi Intelligence**: Protocol analysis, risk assessment, and yield optimization
+- **📊 DeFi Intelligence**: Protocol analysis, risk assessment and yield optimization
 - **🔒 Secure Architecture**: Non-custodial design with comprehensive security
 
 ## 🛠 Tech Stack
@@ -52,7 +52,7 @@ src/
 ## 🔌 API Endpoints
 
 ### System Health
-- `GET /api/health` - System status, uptime, and performance metrics
+- `GET /api/health` - System status, uptime and performance metrics
 
 ### AI Assistant  
 - `POST /api/copilotkit` - Intelligent DeFi conversation endpoint
@@ -545,14 +545,14 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ### Getting Help
 - **Documentation**: [docs.exyra.ai](https://docs.exyra.ai)
 - **GitHub Issues**: [Create an issue](https://github.com/ExyraLabs/exyra/issues)
-- **Community Discord**: [Join our Discord](https://discord.gg/exyra)
+- **Community Discord**: [Join our Discord](https://discord.gg/ExyraLabs)
 - **Telegram**: [@ExyraLabs](https://t.me/ExyraLabs)
 
 ### For Developers
 - **API Questions**: Use GitHub Discussions
 - **Bug Reports**: Create detailed GitHub issues
 - **Feature Requests**: Submit enhancement proposals
-- **Security Issues**: Email security@exyra.ai
+- **Security Issues**: Email hello@exyra.ai
 
 ### Stay Updated
 - **Twitter**: [@ExyraLabs](https://x.com/ExyraLabs)
